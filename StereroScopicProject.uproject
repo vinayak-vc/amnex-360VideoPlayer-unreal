@@ -59,10 +59,6 @@
 			]
 		},
 		{
-			"Name": "PointForgeViewer",
-			"Enabled": true
-		},
-		{
 			"Name": "nDisplay",
 			"Enabled": true,
 			"SupportedTargetPlatforms": [
